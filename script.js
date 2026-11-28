@@ -98,33 +98,37 @@ const RECIPES = [
     category: "Baking",
     origin: "German",
     color: "#8E9B3A",
-    blurb: "A hazelnut cake layered with a cider-simmered apple filling, sweetened with monkfruit.",
+    blurb: "A hazelnut cake layered with a cider-simmered apple filling, sweetened with monk fruit.",
     prep: "40 min", cook: "about 1 hr", serves: "one 26 cm (10 in) cake",
-    check: "The handwritten card has ingredients but no method. Claude wrote the method and the bake time, so check them against how IVTreeFrost makes it.",
+    check: "The handwritten card has no method, so Claude wrote the method and bake time; check them against how IVTreeFrost makes it.",
     ingredients: [
       ["1.5 kg", "apples, peeled, cored and sliced (filling)", "3⅓ lb"],
-      ["245 g", "apple sauce (filling)", "1 cup"],
+      ["245 g", "unsweetened apple sauce (filling)", "1 cup"],
       ["120 ml", "apple cider (filling)", "½ cup"],
       ["10 ml", "vanilla extract (filling)", "2 tsp"],
       ["14 g", "honey (filling)", "2 tsp"],
       ["375 g", "hazelnuts, finely ground (dough)", "about 2¾ cups whole"],
-      ["250 g", "granulated monkfruit sweetener (dough)", "about 1¼ cups"],
-      ["60 drops", "liquid monkfruit (dough)"],
+      ["250 g", "monk fruit + allulose granulated blend (dough)", "about 1¼ cups"],
+      ["60 drops", "liquid monk fruit (dough)"],
       ["225 g", "butter, softened (dough)", "1 cup (2 sticks)"],
       ["2", "eggs (dough)"],
       ["2", "egg whites (dough)"],
-      ["75 g", "flour (dough)", "½ cup + 2 Tbsp"],
+      ["75 g", "whole wheat pastry flour (dough)", "about ¾ cup"],
     ],
     steps: [
       "Make the filling: simmer the apples with the apple sauce, cider, vanilla and honey, stirring now and then, until just tender and most of the liquid is gone, about 15 minutes. Cool.",
       "Heat the oven to 175°C (350°F). Butter and line a 26 cm (10 in) springform pan.",
-      "Beat the butter with the granulated and liquid monkfruit until light. Beat in the 2 whole eggs one at a time.",
+      "Beat the butter with the granulated and liquid monk fruit until light. Beat in the 2 whole eggs one at a time.",
       "Stir in the ground hazelnuts and flour.",
       "Whip the 2 egg whites to soft peaks and fold them into the batter.",
       "Spread half the dough in the pan, spoon the apple filling over it, then dot and spread the rest of the dough on top.",
-      "Bake 55–65 minutes, until golden and a skewer through the top layer comes out clean. Cool in the pan before releasing.",
+      "Bake 55–65 minutes, until golden and a skewer through the top layer comes out clean. Allulose browns faster than sugar, so if the top is dark by 40 minutes, lay foil loosely over it. Cool in the pan before releasing.",
     ],
-    notes: ["Sweetened with monkfruit, honey and fruit only."],
+    notes: [
+      "Sweetened with monk fruit, honey and fruit only.",
+      "Converted for diet (approved): original card had 75 g flour (type not given) and 250 g granulated monkfruit sweetener (blend not given).",
+      "Use the allulose blend rather than the erythritol blend: a 2023 study linked erythritol to higher heart attack and stroke risk.",
+    ],
     links: [],
   },
   {
@@ -163,17 +167,16 @@ const RECIPES = [
     category: "Mains",
     origin: "Italian",
     color: "#B8862E",
-    blurb: "Homemade ravioli with a spiced pumpkin and ricotta filling, tossed in brown butter with apple, sage and walnuts.",
+    blurb: "Homemade whole wheat ravioli with a spiced pumpkin and ricotta filling, tossed in brown butter with apple, sage and walnuts.",
     prep: "1 hr 15 min", cook: "15 min", serves: "4–6",
-    check: "Adjusted for her diet as Claude's best guess: half whole wheat flour, and monkfruit in place of brown sugar. Original amounts are in the notes.",
+    check: "The method after the dough step was cut off in the photo, so Claude filled in the rest.",
     ingredients: [
-      ["190 g", "all-purpose or 00 flour (dough)", "1½ cups"],
-      ["185 g", "whole wheat flour, finely milled (dough)", "1½ cups"],
+      ["375 g", "whole wheat flour, finely milled (dough)", "about 3⅓ cups"],
       ["6 g", "salt (dough)", "1 tsp"],
       ["3", "large eggs (dough)"],
       ["15 ml", "olive oil (dough)", "1 Tbsp"],
-      ["10–30 ml", "water (dough)", "2 tsp, plus more as needed"],
-      ["", "extra flour for rolling"],
+      ["30–60 ml", "water (dough)", "2–4 Tbsp, as needed"],
+      ["", "extra whole wheat flour for rolling"],
       ["245 g", "ricotta cheese (filling)", "1 cup"],
       ["180 g", "pumpkin puree (filling)", "¾ cup"],
       ["30 g", "Parmesan, grated (filling)", "⅓ cup"],
@@ -181,7 +184,7 @@ const RECIPES = [
       ["½ tsp", "garlic powder (filling)"],
       ["½ tsp", "ground cinnamon (filling)"],
       ["½ tsp", "ground allspice (filling)"],
-      ["2 Tbsp", "brown monkfruit sweetener (filling)"],
+      ["22 ml", "maple syrup (filling)", "1½ Tbsp"],
       ["½ tsp", "cayenne (filling)"],
       ["1 tsp", "salt (filling)"],
       ["¼ tsp", "pepper (filling)"],
@@ -193,18 +196,19 @@ const RECIPES = [
       ["30 g", "walnuts, chopped (sauce)", "¼ cup"],
     ],
     steps: [
-      "Make the dough: on a clean counter or large board, mix the two flours and the salt with a fork. Make a well in the middle, like a volcano.",
-      "Add the eggs, olive oil and water to the well and lightly whisk the eggs, keeping them from breaking out of the walls. Gradually pull in flour until a shaggy dough forms.",
-      "Knead 8–10 minutes until smooth. Whole wheat flour drinks more water, so add more a teaspoon at a time if the dough is dry. Wrap and rest 30 minutes.",
-      "Make the filling: stir together the ricotta, pumpkin, Parmesan, egg, spices, sweetener, salt and pepper.",
+      "Make the dough: on a clean counter or large board, mix the flour and salt with a fork. Make a well in the middle, like a volcano.",
+      "Add the eggs, olive oil and 2 Tbsp of the water to the well and lightly whisk the eggs, keeping them from breaking out of the walls. Gradually pull in flour until a shaggy dough forms.",
+      "Knead 8–10 minutes until smooth. Whole wheat flour drinks more water, so add more a teaspoon at a time if the dough is dry or cracks. Wrap and rest at least 30 minutes; the rest softens the bran and makes rolling easier.",
+      "Make the filling: stir together the ricotta, pumpkin, Parmesan, egg, spices, maple syrup, salt and pepper.",
       "Roll the dough very thin in batches. Spoon teaspoons of filling about 5 cm (2 in) apart, cover with a second sheet, press out the air around each mound and cut.",
-      "Set the ravioli on a sheet sprayed with cooking spray. Cook in well-salted boiling water 3–4 minutes, until they float and the edges are tender.",
+      "Set the ravioli on a sheet sprayed with cooking spray. Cook in well-salted boiling water 4–5 minutes, until they float and the edges are tender.",
       "Make the sauce: melt the butter in a large skillet until it smells nutty. Add the sage and apple and cook 3–4 minutes. Stir in the vinegar and walnuts.",
       "Toss the drained ravioli in the sauce and serve.",
     ],
     notes: [
-      "Original dough: 3 cups (375 g) all-purpose flour. Original filling: 2 Tbsp brown sugar.",
-      "The method after the dough step was cut off in the photo, so Claude filled in the rest.",
+      "Original dough: 375 g (3 cups) all-purpose flour and 2 tsp water. Original filling: 2 Tbsp brown sugar.",
+      "Whole wheat pasta dough is darker and nuttier, and tears more easily than white; roll it a touch thicker if it splits.",
+      "If you prefer the original sweetener style, 2 Tbsp brown monk fruit + allulose blend can replace the maple syrup.",
     ],
     links: [],
   },
@@ -238,7 +242,7 @@ const RECIPES = [
       "Set a timer for 30 minutes. When it's done, turn off the heat and move the pot off the burner. Let the pressure come down before opening.",
       "Stir in cilantro to serve.",
     ],
-    notes: [],
+    notes: ["Kept as the original recipe. Not adjusted for diet."],
     links: [],
   },
   {
@@ -246,34 +250,38 @@ const RECIPES = [
     category: "Baking",
     origin: "Mexican",
     color: "#C9973B",
-    blurb: "Mexican sweet bread rolls with a crackly shell-patterned topping, made half with whole wheat flour.",
+    blurb: "Mexican sweet bread rolls with a crackly shell-patterned topping, made with whole wheat flour and sweetened with monk fruit.",
     prep: "40 min + 2–3 hr rising", cook: "18–20 min", serves: "17 conchas",
-    check: "Translated from Spanish. The original lists only ingredients, so Claude wrote the method.",
+    check: "Translated from Spanish. The original lists only ingredients, so Claude wrote the method. The diet conversion is untested, so note how the first batch turns out.",
     ingredients: [
-      ["250 g", "all-purpose flour (dough)", "2 cups"],
-      ["250 g", "whole wheat flour (dough)", "2 cups"],
-      ["150 g", "sugar (dough)", "¾ cup"],
+      ["500 g", "whole wheat flour (dough)", "about 4⅓ cups"],
+      ["150 g", "monk fruit + allulose granulated blend (dough)", "¾ cup"],
+      ["21 g", "honey (dough)", "1 Tbsp"],
       ["11 g", "yeast (dough)", "3½ tsp"],
-      ["120 ml", "water, lukewarm (dough)", "½ cup"],
+      ["150–180 ml", "water, lukewarm (dough)", "⅔–¾ cup"],
       ["2", "eggs (dough)"],
       ["15 ml", "vanilla (dough)", "1 Tbsp"],
       ["½ Tbsp", "ground cinnamon (dough)", "1½ tsp"],
       ["1 pinch", "salt (dough)"],
-      ["150 g", "shortening, lard or margarine (topping)", "¾ cup"],
-      ["150 g", "powdered sugar (topping)", "1¼ cups"],
-      ["150 g", "all-purpose flour (topping)", "1¼ cups"],
+      ["150 g", "unsalted butter, softened, or the original shortening or lard (topping)", "⅔ cup (1⅓ sticks)"],
+      ["150 g", "powdered monk fruit + allulose blend (topping)", "about 1¼ cups"],
+      ["150 g", "whole wheat flour (topping)", "about 1¼ cups"],
     ],
     steps: [
-      "Stir the yeast into the lukewarm water with a pinch of the sugar and let it foam, 5–10 minutes.",
-      "Mix both flours, the rest of the sugar, the cinnamon and the salt. Add the yeast mixture, eggs and vanilla.",
-      "Knead about 10 minutes into a smooth, soft dough. If it feels stiff, add warm water a tablespoon at a time.",
-      "Cover and let rise until doubled, 1–1½ hours.",
-      "Make the topping: mix the shortening, powdered sugar and flour into a smooth paste.",
+      "Stir the yeast and honey into 150 ml of the lukewarm water and let it foam, 5–10 minutes. Yeast can't feed on monk fruit or allulose, so the honey does that job.",
+      "Mix the flour, sweetener, cinnamon and salt. Add the yeast mixture, eggs and vanilla.",
+      "Knead about 10 minutes into a smooth, soft dough. Whole wheat drinks more water, so if it feels stiff, add the remaining water a tablespoon at a time.",
+      "Cover and let rise until doubled, 1½–2 hours (whole wheat rises a little slower).",
+      "Make the topping: mix the butter, powdered sweetener and flour into a smooth paste. If it's too soft to handle, chill it 15 minutes.",
       "Divide the dough into 17 balls (about 60 g each) and set on lined trays.",
       "Flatten a walnut-sized piece of topping into a thin disc for each roll, press it on top and score it in a shell pattern.",
-      "Let rise until puffy, 45–60 minutes. Bake at 180°C (350°F) for 18–20 minutes, until the bottoms are golden.",
+      "Let rise until puffy, 45–60 minutes. Bake at 180°C (350°F) for 18–20 minutes, until the bottoms are golden. Allulose browns faster than sugar, so check at 15 minutes.",
     ],
-    notes: ["“Al estilo chef Roger”: in Chef Roger's style."],
+    notes: [
+      "“Al estilo chef Roger”: in Chef Roger's style.",
+      "Original: 250 g all-purpose + 250 g whole wheat flour, 150 g sugar, 120 ml water; topping of 150 g shortening, lard or margarine, 150 g powdered sugar and 150 g all-purpose flour.",
+      "Expect a denser roll than the original and a brown rather than white shell.",
+    ],
     links: [],
   },
   {
@@ -323,6 +331,7 @@ const store = {
 };
 let prefs = store.get("cookbook-prefs", { ingredients: true, steps: false, notes: false, links: false });
 let category = "All", origin = "All";
+const openRecipes = new Set(); // recipes whose title button is open; kept across searches and filters
 const host = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
@@ -345,11 +354,14 @@ function card(r) {
     </details>`).join("");
   const meta = [["Prep", r.prep], ["Cook", r.cook], ["Serves", r.serves]].filter(m => m[1] != null)
     .map(([k, v]) => `<span>${k} <b>${esc(v)}</b></span>`).join("");
-  return `<article class="card" style="--c:${esc(r.color || "")}">
-    <div class="head"><span class="cat">${[r.category, r.origin].filter(Boolean).map(esc).join(" · ")}</span><h2>${esc(r.title)}</h2>
+  const id = esc(r.title);
+  return `<details class="card" data-recipe="${id}" style="--c:${esc(r.color || "")}"${openRecipes.has(r.title) ? " open" : ""}>
+    <summary class="title-btn"><span class="tb-text"><span class="cat">${[r.category, r.origin].filter(Boolean).map(esc).join(" · ")}</span><h2>${esc(r.title)}</h2></span>
+      ${r.check ? `<span class="flag" title="Needs a look">!</span>` : ""}<span class="chev" aria-hidden="true">▾</span></summary>
+    <div class="head">
       ${r.blurb ? `<p class="blurb">${esc(r.blurb)}</p>` : ""}
       ${r.check ? `<p class="check"><b>Needs a look:</b> ${esc(r.check)}</p>` : ""}<div class="meta">${meta}</div></div>
-    <div class="drawers">${drawers}</div></article>`;
+    <div class="drawers">${drawers}</div></details>`;
 }
 
 function render() {
@@ -418,6 +430,10 @@ document.querySelectorAll("#viewMenu input[data-sec]").forEach(cb => {
 document.getElementById("openAll").addEventListener("click", () => document.querySelectorAll("#grid details").forEach(d => d.open = true));
 document.getElementById("closeAll").addEventListener("click", () => document.querySelectorAll("#grid details").forEach(d => d.open = false));
 document.getElementById("q").addEventListener("input", render);
+document.getElementById("grid").addEventListener("toggle", e => {
+  const d = e.target; if (!d.matches || !d.matches("details.card")) return;
+  d.open ? openRecipes.add(d.dataset.recipe) : openRecipes.delete(d.dataset.recipe);
+}, true);
 
 buildCategories();
 render();
