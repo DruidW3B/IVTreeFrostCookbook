@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IVTreeFrost's Cookbook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Caveat:wght@500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="mast">
+  <div class="wrap">
+    <div class="eyebrow">from the kitchen of</div>
+    <h1>IVTreeFrost's Cookbook</h1>
+    <p>Favorite recipes, kept in one place. Open any card's drawers to see what goes in, how it's made, and the little notes that make it hers.</p>
+    <span class="draft">Draft look</span>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="search"><input id="q" type="search" placeholder="Search recipes or ingredients" aria-label="Search recipes"></div>
+    <div class="ctrl">
+      <button class="btn" id="catBtn" aria-haspopup="true" aria-expanded="false">Category: <span id="catLabel">All</span> <span class="chev">▾</span></button>
+      <div class="menu left" id="catMenu" role="menu" hidden></div>
+    </div>
+    <div class="ctrl">
+      <button class="btn" id="originBtn" aria-haspopup="true" aria-expanded="false">Origin: <span id="originLabel">All</span> <span class="chev">▾</span></button>
+      <div class="menu left" id="originMenu" role="menu" hidden></div>
+    </div>
+    <div class="ctrl">
+      <button class="btn" id="viewBtn" aria-haspopup="true" aria-expanded="false">Show details <span class="chev">▾</span></button>
+      <div class="menu" id="viewMenu" hidden>
+        <h4>Open by default</h4>
+        <label><input type="checkbox" id="pref-ingredients" data-sec="ingredients"> Ingredients</label>
+        <label><input type="checkbox" id="pref-steps" data-sec="steps"> Method</label>
+        <label><input type="checkbox" id="pref-notes" data-sec="notes"> Notes</label>
+        <label><input type="checkbox" id="pref-links" data-sec="links"> Links</label>
+        <hr>
+        <button class="opt" id="openAll" type="button">Open everything</button>
+        <button class="opt" id="closeAll" type="button">Close everything</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main><div class="wrap">
+  <p class="count" id="count"></p>
+  <div class="grid" id="grid"></div>
+</div></main>
+
+<footer><div class="wrap">Recipes are added in the RECIPES list at the top of this page's script.</div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
